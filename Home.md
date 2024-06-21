@@ -6,7 +6,7 @@ Welcome to the official documentation for **Domail**. Here you will find all the
 
 To help you get started and make the most out of Domail, we have prepared the following guides:
 
-1. [User interface documentation](path/to/your/GettingStartedGuide.pdf)
+1. [User Interface Documentation](path/to/your/GettingStartedGuide.pdf)
 2. [Developer's Guide](path/to/your/AdvancedFeaturesGuide.pdf)
 
 ## Additional Resources
