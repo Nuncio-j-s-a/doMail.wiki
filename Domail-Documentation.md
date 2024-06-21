@@ -1,4 +1,3 @@
-# Domail Documentation
 
 Welcome to the official documentation for **Domail**. Here you will find all the information you need to use our product effectively.
 
